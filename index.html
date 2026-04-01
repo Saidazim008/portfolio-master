@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <!-- ? link boxicon -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="hero-wrapper">
+        <div class="blur-circle purple-circle"></div>
+        <div class="blur-circle blue-circle"></div>
+
+        <div class="hero-content">
+            <div class="profile-img-box" data-aos="zoom-in">
+                <img src="assets/image.png" alt="Profile">
+            </div>
+
+            <h1 class="main-title" data-aos="fade-up">
+                Salom, Men Saidazim Web <span class="gradient-text">Developer</span>man
+            </h1>
+
+            <p class="main-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Full-Stack Developer | UI/UX Enthusiast | Problem Solver
+            </p>
+
+            <p class="main-description" data-aos="fade-up" data-aos-delay="200">
+                Zamonaviy veb-ilovalar yaratishda 5+ yillik tajriba. React, Node.js va modern texnologiyalar bilan
+                murakkab muammolarni yechaman.
+            </p>
+
+            <div class="btn-group" data-aos="fade-up" data-aos-delay="300">
+                <a href="https://github.com/" class="btn btn-primary">Loyihalarni Ko'rish</a>
+                <a href="#contact" class="btn btn-secondary">Bog'lanish</a>
+            </div>
+
+            <div class="social-links" data-aos="fade-up" data-aos-delay="400">
+                <a href="https://t.me/@Saidazim_008" class="social-icon"><i class='bx bxl-telegram'></i></a>
+                <a href="https://www.instagram.com/?hl=en" class="social-icon"><i class='bx bxl-instagram'></i><i data-lucide="linkedin"></i></a>
+                <a href="https://github.com/" class="social-icon"><i class='bx bxl-github'></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-wrapper">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="main-title" style="font-size: 3rem;">Men Haqimda</h2>
+                <p class="main-subtitle">Professional tajriba va ko'rsatkichlar</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in">
+                    <div class="stat-icon-box"><i data-lucide="briefcase"></i></div>
+                    <div class="stat-number">1+</div>
+                    <div class="stat-label">Yillik Tajriba</div>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-icon-box" "><i data-lucide=" layers"></i></div>
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Loyihalar</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-wrapper">
+        <div class="container grid-two-cols">
+
+            <div data-aos="fade-right">
+                <h3 class="main-title" style="font-size: 2.5rem; text-align: left;">Aloqa Ma'lumotlari</h3>
+                <p style="color: var(--gray-500); margin-bottom: 2rem;">Menga xabar yuboring va men siz bilan tez orada
+                    bog'lanaman.</p>
+
+                <div class="info-card">
+                    <div class="info-icon-box"><i data-lucide="mail"></i></div>
+                    <div>
+                        <p class="info-label">Email</p>
+                        <p class="info-value">contact@example.com</p>
+                    </div>
+                </div>
+
+                <div class="info-card" style="margin-top: 1rem;">
+                    <div class="info-icon-box"><i data-lucide="phone"></i></div>
+                    <div>
+                        <p class="info-label">Telefon</p>
+                        <p class="info-value">+998 90 123 45 67</p>
+                    </div>
+                </div>
+            </div>
+
+            <div data-aos="fade-left">
+                <form class="contact-form">
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; font-weight: 600; margin-bottom: 0.5rem;">Ismingiz</label>
+                        <input type="text" placeholder="Ismingizni kiriting" required
+                            style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #ddd; outline: none;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; font-weight: 600; margin-bottom: 0.5rem;">Email
+                            manzilingiz</label>
+                        <input type="email" placeholder="Emailingizni kiriting" required
+                            style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #ddd; outline: none;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; font-weight: 600; margin-bottom: 0.5rem;">Xabaringiz</label>
+                        <textarea placeholder="Loyihangiz haqida qisqacha..." rows="4" required
+                            style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #ddd; outline: none;"></textarea>
+                    </div>
+
+                    <button type="submit" class="form-btn">Xabarni Yuborish</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer-wrapper">
+        <p>Made with <i data-lucide="heart" class="heart-icon"></i> by Developer © 2026</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
