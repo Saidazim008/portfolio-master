@@ -29,14 +29,17 @@ body {
     padding: 0 20px;
 }
 
-/* 2. Hero Section */
+/* 2. Hero Section - Ixchamlashtirilgan versiya */
 .hero-wrapper {
-    min-height: 100vh;
+    padding: 10px 0;
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
     overflow: hidden;
+    /* 100vh o'rniga kichikroq qiymat */
+    min-height: 60vh;
+    padding-bottom: clamp(20px, 5vh, 40px);
     background: linear-gradient(135deg, #f5f3ff 0%, #ffffff 100%);
 }
 
@@ -101,7 +104,7 @@ body {
 }
 
 .main-title {
-   font-size: 40px;
+    font-size: 40px;
     font-weight: 800;
     margin-bottom: 20px;
 }
@@ -125,7 +128,7 @@ body {
     margin: 0 auto 40px;
 }
 
-/* 3. Tugmalar */
+/* 3. Tugmalar va Socials */
 .btn-group {
     display: flex;
     gap: 20px;
@@ -161,6 +164,11 @@ body {
     display: flex;
     gap: 20px;
     justify-content: center;
+    /* Margin-top ni kamaytiramiz yoki minus beramiz */
+    margin-top: -10px;
+    /* Agar juda yuqoriga chiqib ketsa, buni 0 yoki 10px qiling */
+    position: relative;
+    z-index: 10;
 }
 
 .social-icon {
@@ -183,22 +191,10 @@ body {
     color: var(--purple-600);
 }
 
-/* 4. About & Stats */
+/* 4. About & Stats Section */
 .about-wrapper {
     padding: 100px 0;
     background: #fafafa;
-}
-
-.section-title {
-    font-size: 2.5rem;
-    text-align: center;
-    margin-bottom: 10px;
-}
-
-.section-subtitle {
-    text-align: center;
-    color: var(--gray-500);
-    margin-bottom: 60px;
 }
 
 .stats-grid {
@@ -232,22 +228,121 @@ body {
     justify-content: center;
 }
 
-.blue-icon {
-    background: #eff6ff;
-    color: var(--blue-600);
-}
-
-.green-icon {
-    background: #f0fdf4;
-    color: #22c55e;
-}
-
 .stat-number {
     font-size: 2rem;
     font-weight: 700;
 }
 
-/* 5. Contact Section */
+/* --- YANGI: ABOUT HIGHLIGHTS CARD STYLES --- */
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.h-card {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    text-align: center;
+    border: 1px solid #f1f5f9;
+    transition: var(--transition);
+}
+
+.h-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--purple-600);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+.h-icon-box {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.blue-soft {
+    background: #eff6ff;
+    color: var(--blue-600);
+}
+
+.purple-soft {
+    background: #f5f3ff;
+    color: var(--purple-600);
+}
+
+.orange-soft {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.green-soft {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+/* 5. Skills Section */
+.skills-category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.s-card {
+    background: white;
+    padding: 35px;
+    border-radius: 24px;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.s-card:hover {
+    border-color: var(--blue-600);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+}
+
+.s-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.badge-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.badge {
+    background: #eff6ff;
+    color: #1e40af;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.badge:hover {
+    background: #dbeafe;
+    transform: translateY(-2px);
+}
+
+.btn-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+    /* 40px edi, 20px ga tushirdik */
+}
+
+
+/* 6. Contact Section */
 .contact-wrapper {
     padding: 100px 0;
 }
@@ -258,24 +353,25 @@ body {
     gap: 50px;
 }
 
-.contact-title {
-    font-size: 2rem;
-    margin-bottom: 15px;
-}
-
 .info-card {
     display: flex;
     align-items: center;
     gap: 15px;
-    margin-bottom: 20px;
     padding: 20px;
     background: #f8fafc;
     border-radius: 15px;
+    margin-bottom: 20px;
 }
 
-.blue-bg {
-    background: var(--blue-600) !important;
-    color: white !important;
+.info-icon-box {
+    width: 50px;
+    height: 50px;
+    background: var(--blue-600);
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .contact-form-box {
@@ -299,7 +395,7 @@ body {
 .form-group input,
 .form-group textarea {
     width: 100%;
-    padding: 12px 15px;
+    padding: 12px;
     border: 1px solid #e2e8f0;
     border-radius: 10px;
     outline: none;
@@ -309,7 +405,6 @@ body {
 .form-group input:focus,
 .form-group textarea:focus {
     border-color: var(--purple-600);
-    box-shadow: 0 0 0 4px rgba(147, 51, 234, 0.1);
 }
 
 .form-btn {
@@ -325,11 +420,11 @@ body {
 }
 
 .form-btn:hover {
-    opacity: 0.9;
     transform: translateY(-2px);
+    opacity: 0.9;
 }
 
-/* 6. Footer */
+/* 7. Footer */
 .footer-wrapper {
     padding: 50px 0;
     background: var(--gray-900);
@@ -342,12 +437,219 @@ body {
     width: 18px;
 }
 
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    /* Fonni xiralashtirish */
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 32px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    animation: modalZoom 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes modalZoom {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close-modal {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+    font-size: 32px;
+    font-weight: 300;
+    cursor: pointer;
+    color: var(--gray-500);
+    line-height: 1;
+    transition: var(--transition);
+}
+
+.close-modal:hover {
+    color: var(--purple-600);
+    transform: rotate(90deg);
+}
+
+/* Modal ichidagi iconni markazlash */
+#modalIcon {
+    margin: 0 auto 20px !important;
+}
+
+/* Boxlarni bosiladigan (cursor:pointer) qilish */
+.h-card {
+    cursor: pointer;
+}
+
+/* Mobil qurilmalar uchun modal moslashuvi */
+@media (max-width: 480px) {
+    .modal-content {
+        padding: 30px 20px;
+        border-radius: 24px;
+    }
+
+    #modalTitle {
+        font-size: 1.5rem !important;
+    }
+}
+
+/* Responsive */
 @media (max-width: 768px) {
     .grid-two-cols {
-        grid-template-cols: 1fr;
+        grid-template-columns: 1fr;
     }
 
     .main-title {
         font-size: 2.8rem;
+    }
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ============================================================
+    MUKAMMAL RESPONSIVLIK (MEDIA QUERIES)
+   ============================================================ */
+
+/* 1. Katta planshetlar va kichik noutbuklar (992px gacha) */
+@media (max-width: 992px) {
+    .container {
+        padding: 0 40px;
+    }
+
+    .grid-two-cols {
+        gap: 30px;
+    }
+}
+
+/* 2. Planshetlar va Katta telefonlar (768px gacha) */
+@media (max-width: 768px) {
+
+    /* Hero Section */
+    .hero-wrapper {
+        padding: 80px 20px;
+        min-height: auto;
+        /* Mobil qurilmada balandlikni moslashtirish */
+    }
+
+    .main-title {
+        font-size: 2.5rem;
+        /* Sarlavha biroz kichrayadi */
+        line-height: 1.2;
+    }
+
+    .profile-img-box {
+        width: 180px;
+        height: 180px;
+    }
+
+    /* Tugmalar - ustma-ust tushishi uchun */
+    .btn-group {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto 30px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+        padding: 12px 25px;
+    }
+
+    /* Gridlar - hammasi bitta ustunga o'tadi */
+    .stats-grid,
+    .highlights-grid,
+    .skills-category-grid,
+    .grid-two-cols {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Bo'limlar orasidagi paddingni kamaytirish */
+    .about-wrapper,
+    .contact-wrapper,
+    .py-20 {
+        padding: 60px 0;
+    }
+
+    .section-header h2 {
+        font-size: 2.2rem !important;
+    }
+
+    /* Fondagi doiralarni mobil uchun kichraytirish      */
+    .purple-circle {
+        width: 150px;
+        height: 150px;
+    }
+
+    .blue-circle {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+/* 3. Kichik mobil telefonlar (480px gacha) */
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2rem;
+    }
+
+    .main-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .contact-form-box {
+        padding: 25px 20px;
+        /* Formadagi ichki bo'shliqni kamaytirish */
+    }
+
+    .stat-card,
+    .h-card,
+    .s-card {
+        padding: 25px 15px;
+    }
+
+    .info-card {
+        flex-direction: column;
+        /* Kontakt ma'lumotlari markazga keladi */
+        text-align: center;
+    }
+}
+
+/* 4. Gorizontal (Landscape) holatdagi telefonlar uchun */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-wrapper {
+        min-height: 150vh;
+        /* Scroll qilishga joy qoldirish */
     }
 }
